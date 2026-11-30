@@ -5,15 +5,6 @@ import { FadeIn } from "@/components/FadeIn";
 
 const projects = [
   {
-    title: "EduExamin.com",
-    description:
-      "Educational platform for creating and practicing exams using MCQ and True/False questions.",
-    image: "/projects/project-1.PNG",
-    tags: ["React", "Tailwind CSS", "PHP", "Laravel", "Mysql"],
-    link: "https://eduexamin.com",
-    github: "",
-  },
-  {
     title: "Invoice Manager",
     description:
       "Custom invoice generation system developed for a client that allows him to create and manage invoices with a user-friendly interface.",
